@@ -1,4 +1,4 @@
-package test;
+package OOPs;
 
 public class Car {
     String color;

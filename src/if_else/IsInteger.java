@@ -2,7 +2,7 @@ package if_else;
 
 import java.util.Scanner;
 
-public class IsInteger {
+public class  IsInteger {
     static void main(String[] args) {
         Scanner sb = new Scanner(System.in);
         System.out.print("Enter Number: ");
